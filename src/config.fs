@@ -15,7 +15,7 @@
 RECORDFILE /spiffs/config.fs
 
 \ router parameters
-z" Livebox-1390L"      constant WIFI_SSID
-z" z4S3RuPgdopjekrNQC" constant WIFI_PSWD
+z" myBox_SSID"      constant WIFI_SSID
+z" myBox_password"  constant WIFI_PSWD
 
 <EOF>
